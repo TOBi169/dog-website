@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هومز | الرفاهية المطلقة لكلبك</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #e67e22;
+            --bg-color: #f4f7f6;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0; line-height: 1.6; background-color: var(--bg-color); color: #333;
+        }
+        header {
+            background: var(--primary-color); color: white; padding: 2rem; text-align: center;
+        }
+        nav { background: #34495e; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .highlight { color: var(--accent-color); font-weight: bold; }
+        .footer { background: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        img { max-width: 100%; border-radius: 5px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: right; }
+        th { background: #eee; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>فندق لوفينغ هومز (Loving Homes)</h1>
+    <p>الخيار الأول لإقامة الكلاب في هونج كونج</p>
+</header>
+
+<nav>
+    <a href="#about">عن الفندق</a>
+    <a href="#services">المرافق</a>
+    <a href="#packages">الحزم الغذائية</a>
+    <a href="#contact">اتصل بنا</a>
+</nav>
+
+<div class="container">
+    
+    <section id="about">
+        <h2>عن شركتنا</h2>
+        <p>نحن شركة رائدة نستخدم أحدث تكنولوجيا المعلومات لتوفير أفضل تجربة حجز وإقامة لحيواناتكم الأليفة. تم تصميم هذا الموقع ليكون سهل الاستخدام ومتوافقاً مع كافة الأجهزة.</p>
+    </section>
+
+    <hr>
+
+    <section id="services">
+        <h2>مرافقنا الفاخرة</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>خدمات العناية</h3>
+                <ul>
+                    <li>صالة للحلاقة ومنتجع صحي.</li>
+                    <li>غرف مزودة بتدفئة/تبريد تحت الأرضية وتلفزيون.</li>
+                    <li>خدمات بيطرية متاحة على مدار 24 ساعة.</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>الأنشطة الخارجية</h3>
+                <ul>
+                    <li>مراعي خارجية آمنة.</li>
+                    <li>تسيير ومراقبة الحيوانات الأليفة.</li>
+                    <li>مساحات عشب خاصة وحظيرة لعب داخلية.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages">
+        <h2>حزم الإقامة المتاحة</h2>
+        <table>
+            <tr>
+                <th>الحزمة</th>
+                <th>المميزات</th>
+            </tr>
+            <tr>
+                <td class="highlight">المميزة</td>
+                <td>المشي 4 مرات، مساحة عشب خاصة، تحديثات صور يومية، مكافآت.</td>
+            </tr>
+            <tr>
+                <td>الكلاسيكية</td>
+                <td>المشي 3 مرات، حظيرة لعب داخلية، جلسة حلاقة وتنظيف.</td>
+            </tr>
+            <tr>
+                <td>اليوم</td>
+                <td>المشي مرتين، مسار الرشاقة، حفر حفرة في الرمل.</td>
+            </tr>
+        </table>
+        <p><strong>ملاحظة:</strong> تتوفر حزم مخصصة للإقامات الطويلة، يرجى التواصل معنا للترتيب.</p>
+    </section>
+
+    <section id="contact">
+        <h2>اطلب الخدمة الآن</h2>
+        <form>
+            <label>اسم صاحب الحيوان:</label><br>
+            <input type="text" style="width:100%; padding:8px;"><br><br>
+            <label>نوع الحزمة المطلوبة:</label><br>
+            <select style="width:100%; padding:8px;">
+                <option>المميزة</option>
+                <option>الكلاسيكية</option>
+                <option>حزمة مخصصة</option>
+            </select><br><br>
+            <button type="button" style="background:var(--accent-color); color:white; border:none; padding:10px 20px; cursor:pointer;">إرسال الطلب</button>
+        </form>
+    </section>
+
+</div>
+
+<div class="footer">
+    <p>جميع الحقوق محفوظة &copy; 2026 فندق لوفينغ هومز - تصميم مطور المواقع المعتمد</p>
+</div>
+
+</body>
+</html>
